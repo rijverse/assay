@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: oklch(0.16 0.01 250);
+  --color-panel: oklch(0.21 0.012 250);
+  --color-border: oklch(0.31 0.012 250);
+  --color-accent: oklch(0.72 0.16 250);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: oklch(0.92 0.005 250);
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}

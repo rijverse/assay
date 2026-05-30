@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# uv
+# (uv.lock IS committed)
+
+# Secrets and local env. Cloud-provider API keys (OpenAI, Cohere, ...) live in .env.
+# Never commit them. Commit a .env.example with placeholder values instead.
+.env
+.env.*
+!.env.example
+
+# Assay local data (projects, sqlite db, caches, blobs)
+.assay/
+*.sqlite
+*.sqlite3
+*.db
+
+# Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+# Built frontend lands here. Keep the dir (for packaging/force-include) but ignore the build.
+src/assay/web/static/*
+!src/assay/web/static/.gitkeep
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.log
